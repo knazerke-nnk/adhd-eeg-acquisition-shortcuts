@@ -1,0 +1,7 @@
+{
+  "loader": {"fs": 128.0},
+  "concepts": {"line_freq": 50.0, "eeg_band": [1.0, 40.0], "ptp_uv": 200.0,
+               "fc_channels": ["Fz", "F3", "F4", "Cz", "C3", "C4"], "eeg_ref_sec": 60.0, "eeg_min_sec": 20.0},
+  "evaluation": {"folds": 5, "repeats": 5, "cal_frac": 0.25, "target_se": 0.90, "alpha": 0.10},
+  "neural": {"max_epochs": 100, "patience": 15, "batch": 64}
+}

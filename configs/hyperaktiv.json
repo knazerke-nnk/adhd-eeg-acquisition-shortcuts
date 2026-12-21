@@ -1,0 +1,6 @@
+{
+  "loader": {"column_map": {}},
+  "concepts": {"counts_thr": 100.0, "counts_nonwear_run": 60, "counts_ref_epochs": 1440, "counts_min_epochs": 360},
+  "evaluation": {"folds": 5, "repeats": 5, "cal_frac": 0.25, "target_se": 0.90, "alpha": 0.10},
+  "interactions": []
+}

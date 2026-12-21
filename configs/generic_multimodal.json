@@ -1,0 +1,8 @@
+{
+  "concepts": {"line_freq": 50.0, "ptp_uv": 200.0, "enmo_thr_g": 0.03, "p3_min_epochs": 20},
+  "evaluation": {"folds": 5, "repeats": 5, "cal_frac": 0.25, "separate_conformal": false,
+                 "target_se": 0.90, "alpha": 0.10, "min_avail_frac": 0.5},
+  "interactions": [["beh_rtv", "eeg_p3_amp"], ["sen_intermittency", "eeg_theta_fc"], ["beh_omission", "eeg_beta_fc"]],
+  "neural": {"d_model": 64, "heads": 4, "depth": 2, "ff": 128, "dropout": 0.1, "lr": 0.0003,
+             "max_epochs": 100, "patience": 15}
+}

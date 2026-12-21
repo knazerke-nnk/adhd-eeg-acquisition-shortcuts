@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "How much of EEG-based ADHD classification do acquisition variables explain? Code"
+type: software
+license: MIT
+authors:
+  - family-names: "[Surname]"
+    given-names: "[Given name]"
+    affiliation: "[Institution]"
+repository-code: "https://github.com/knazerke-nnk/adhd-eeg-acquisition-shortcuts"
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - ADHD
+  - EEG
+  - machine learning
+  - shortcut learning
+  - external replication

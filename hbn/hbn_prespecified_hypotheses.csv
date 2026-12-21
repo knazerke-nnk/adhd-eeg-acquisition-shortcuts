@@ -1,0 +1,5 @@
+hypothesis,result,supported
+H1 random window assignment raises child AUROC by >= 0.10,"gap LR 0.143, GBM 0.186",True
+H2 duration+amplitude CI includes 0.50,0.496 (0.474-0.516),True
+H3 two-concept head (age-adjusted) AUROC <= 0.60,0.475,True
+H4 end-to-end network exceeds the two-concept head,conv-transformer 0.564 (0.525-0.608) vs head 0.475; 5 x 5-fold CV,True
