@@ -4,9 +4,9 @@ title: "Recording duration rivals EEG features in ADHD classification: code"
 type: software
 license: MIT
 authors:
-  - family-names: "[Surname]"
-    given-names: "[Given name]"
-    affiliation: "[Institution]"
+  - family-names: "Karim"
+    given-names: "Nazerke"
+    affiliation: "Korkyt Ata Kyzylorda University"
 repository-code: "https://github.com/knazerke-nnk/adhd-eeg-acquisition-shortcuts"
 version: "1.0.0"
 date-released: "2026-12-21"
