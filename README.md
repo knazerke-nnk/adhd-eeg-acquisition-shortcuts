@@ -1,6 +1,8 @@
 # How much of EEG-based ADHD classification do acquisition variables explain?
 
-Code for the article *How much of EEG-based ADHD classification do acquisition variables explain? Participant-level validation, external replication and an interpretable concept model on three public datasets*.
+# Recording duration rivals EEG features in ADHD classification
+
+Code for the article *Recording duration rivals EEG features in ADHD classification: a participant-level validation with external replication*.
 
 The code reproduces every table, figure and number in the manuscript from three public datasets:
 
