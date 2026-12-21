@@ -1,4 +1,3 @@
-# How much of EEG-based ADHD classification do acquisition variables explain?
 
 # Recording duration rivals EEG features in ADHD classification
 
