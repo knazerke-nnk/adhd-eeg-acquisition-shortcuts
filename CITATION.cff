@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article."
-title: "How much of EEG-based ADHD classification do acquisition variables explain? Code"
+title: "Recording duration rivals EEG features in ADHD classification: code"
 type: software
 license: MIT
 authors:
