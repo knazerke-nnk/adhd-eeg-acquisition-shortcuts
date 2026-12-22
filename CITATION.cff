@@ -9,8 +9,8 @@ authors:
     affiliation: "Korkyt Ata Kyzylorda University"
     orcid: https://orcid.org/0009-0006-9460-4252
 repository-code: "https://github.com/knazerke-nnk/adhd-eeg-acquisition-shortcuts"
-version: "1.0.0"
-date-released: "2026-12-21"
+version: "1.1.0"
+date-released: "2026-12-22"
 keywords:
   - ADHD
   - EEG
