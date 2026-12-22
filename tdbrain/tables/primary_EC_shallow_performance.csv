@@ -1,0 +1,2 @@
+model,n,n_pos,auroc,auprc,brier,cal_slope,cal_intercept,sensitivity,specificity,ppv,npv,balanced_accuracy,referral,auroc_lo,auroc_hi,auprc_lo,auprc_hi,brier_lo,brier_hi,sensitivity_lo,sensitivity_hi,specificity_lo,specificity_hi
+"ShallowConvNet, per-window unit SD",93.0,67.0,0.5161,0.7303,0.2225,0.0171,0.0212,0.8448,0.2231,0.7366,0.3993,,0.8258,0.455,0.5817,0.645,0.8303,0.1788,0.2672,0.8,0.8831,0.1524,0.3

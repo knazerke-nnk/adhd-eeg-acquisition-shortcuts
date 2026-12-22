@@ -1,0 +1,2 @@
+model,n,n_pos,auroc,auprc,brier,cal_slope,cal_intercept,sensitivity,specificity,ppv,npv,balanced_accuracy,referral,auroc_lo,auroc_hi,auprc_lo,auprc_hi,brier_lo,brier_hi,sensitivity_lo,sensitivity_hi,specificity_lo,specificity_hi
+"End-to-end classifier, per-window unit SD",93.0,67.0,0.4303,0.6834,0.2321,-0.5319,-0.0023,0.8239,0.1231,0.7082,0.1975,,0.8387,0.3801,0.4876,0.5962,0.7957,0.1884,0.2767,0.7778,0.871,0.0615,0.1909

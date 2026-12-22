@@ -1,0 +1,6 @@
+hypothesis,statement,"result (primary sample, eyes closed, 5 x 5-fold CV)",outcome
+H1,Random window assignment raises participant-level AUROC by >= 0.10 over grouped CV,GBM 0.505 -> 0.989; LR 0.597 -> 0.962,supported
+H2,Duration and amplitude do not discriminate (95% CI includes 0.50),0.635 (95% CI 0.543–0.726),not supported
+H3,Age-adjusted two-concept head does not exceed AUROC 0.60,0.450 (95% CI 0.394–0.507),supported
+H4,End-to-end network exceeds the two-concept head,conv-transformer 0.430 (95% CI 0.380–0.488); ShallowConvNet 0.516 (95% CI 0.455–0.582),not supported
+H5,Provenance comparator discriminates (95% CI excludes 0.50),0.972 (95% CI 0.941–0.994),supported
